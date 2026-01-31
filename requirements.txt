@@ -26,3 +26,10 @@ lxml==4.9.3
 
 # dotenv for environment variables
 python-dotenv==1.0.0
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-multipart
+werkzeug
+flask-cors
