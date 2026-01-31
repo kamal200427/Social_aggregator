@@ -1,0 +1,75 @@
+.notfound-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in;
+}
+
+.error-code {
+  font-size: 120px;
+  font-weight: 800;
+  color: #38bdf8;
+  animation: pulse 1.5s infinite;
+}
+
+.emoji {
+  font-size: 50px;
+  margin: 10px 0;
+  animation: float 2.5s ease-in-out infinite;
+}
+
+.notfound-container h2 {
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.notfound-container p {
+  max-width: 420px;
+  margin: 10px 0 20px;
+  color: #cbd5f5;
+}
+
+.home-btn {
+  background: #38bdf8;
+  border: none;
+  padding: 12px 20px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.home-btn:hover {
+  background: #0ea5e9;
+  transform: scale(1.05);
+}
+
+/* 🔄 Animations */
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

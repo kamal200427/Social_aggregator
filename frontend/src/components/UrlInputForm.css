@@ -1,0 +1,36 @@
+.url-input-form {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.url-input-form form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.url-input-form input {
+  width: 60%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.url-input-form button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.url-input-form button:disabled {
+  background-color: #888;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}

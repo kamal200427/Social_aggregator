@@ -1,0 +1,99 @@
+.navbar {
+padding: 0%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  background-color: #0c243d;
+  color: white;
+}
+
+.navbar-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.login-btn {
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.login-btn:hover {
+  background-color: white;
+  color: #1f2933;
+}
+
+.register-btn {
+  background-color: #6099f4;
+  color: rgb(243, 240, 240);
+}
+
+.register-btn:hover {
+  background-color: #2563eb;
+}
+.user-menu {
+  position: relative;
+}
+
+.user-icon {
+  font-size: 24px;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+  color: #c9d5ee;
+}
+
+.user-icon:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.user-dropdown {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: #1e293b;
+  color: white;
+  padding: 12px;
+  width: 220px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  z-index: 100;
+}
+
+.user-dropdown p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.logout-btn {
+  width: 100%;
+  margin-top: 10px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #b91c1c;
+}
+.name{
+  font-size: small;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
